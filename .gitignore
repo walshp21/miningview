@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+>>>>>>> 4f496537f61353b8534cc42dd75525c35b994017
 # dependencies
 /node_modules
 /.pnp
